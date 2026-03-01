@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the complete gaming station website with Header, Hero, Pricing, Location, and Footer sections.",
+  "frontend/src/components/Header.tsx": "Fixed navigation header with logo, desktop/mobile menu, and smooth scroll navigation to page sections.",
+  "frontend/src/components/Hero.tsx": "Hero section with PlayStation gaming station branding, tagline highlighting PlayStation consoles (PS3, PS4, PS5), and call-to-action button with PlayStation-themed hero image.",
+  "frontend/src/components/Pricing.tsx": "Pricing section displaying four gaming options (PS3, PS4, PS5, and Arcade Machine) with their respective rates in a responsive grid layout, featuring PlayStation setup image and booking functionality.",
+  "frontend/src/components/Location.tsx": "Location section with three contact cards displaying updated address (Gaffar Manzil Street No.1 near Shahbaan General Store, PINCODE 110025), phone (7838028734), and hours (Everyday 11:00 AM – 12:00 AM), with email field removed and map placeholder.",
+  "frontend/src/components/Footer.tsx": "Footer with brand information, quick links, social media icons, new Menu section describing food services (burger, chips, cold drink, momos), and caffeine.ai attribution.",
+  "frontend/src/index.css": "Global styles with custom gaming color scheme using OKLCH colors, Orbitron and Rajdhani font imports, and custom animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom font families (Orbitron, Rajdhani) for the gaming aesthetic.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as the static website doesn't require backend queries."
+}
